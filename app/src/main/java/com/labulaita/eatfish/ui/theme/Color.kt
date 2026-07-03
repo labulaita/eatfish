@@ -2,15 +2,27 @@ package com.labulaita.eatfish.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Green80 = Color(0xFF4CAF50)
-val GreenGrey80 = Color(0xFF81C784)
-val Red80 = Color(0xFFEF5350)
-val Orange80 = Color(0xFFFF9800)
+// === iOS-inspired palette ===
 
-val Green40 = Color(0xFF2E7D32)
-val GreenGrey40 = Color(0xFF4CAF50)
-val Red40 = Color(0xFFD32F2F)
-val Orange40 = Color(0xFFEF6C00)
+// Accent — warm coral (food-friendly, replaces iOS blue)
+val Coral = Color(0xFFFF6B35)
+val CoralLight = Color(0xFFFFF0EB)
 
-val SurfaceDark = Color(0xFF1B1B1F)
-val SurfaceLight = Color(0xFFFFFBFE)
+// Semantic colors — Apple system colors
+val AppleGreen  = Color(0xFF34C759)   // fresh
+val AppleOrange = Color(0xFFFF9500)   // warning
+val AppleRed    = Color(0xFFFF3B30)   // expired / delete
+val AppleBlue   = Color(0xFF007AFF)   // links, secondary actions
+
+// Neutrals — Apple Human Interface Guidelines
+val SystemBackground = Color(0xFFF2F2F7)  // main background
+val SystemCard        = Color(0xFFFFFFFF)  // card / surface
+val SystemGray2       = Color(0xFFAEAEB2)
+val SystemGray4       = Color(0xFFD1D1D6)
+val SystemGray5       = Color(0xFFE5E5EA)  // separator
+val SystemGray6       = Color(0xFFF2F2F7)
+
+// Text
+val TextPrimary   = Color(0xFF1C1C1E)
+val TextSecondary = Color(0xFF8E8E93)
+val TextTertiary  = Color(0xFFAEAEB2)

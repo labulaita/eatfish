@@ -1,22 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- EatFish — pure checklist: track every ingredient -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <!-- 绿色圆形背景 -->
-    <path
-        android:fillColor="#4CAF50"
-        android:pathData="M54,54m-40,0a40,40 0,1 1,80 0a40,40 0,1 1,-80 0" />
-    <!-- 鱼身体 -->
+
+    <!-- ═══ Checklist card — rounded white background ═══ -->
     <path
         android:fillColor="#FFFFFF"
-        android:pathData="M42,54 Q54,38 66,54 Q54,70 42,54Z" />
-    <!-- 鱼眼 -->
+        android:pathData="M24,24 L84,24 Q90,24 90,30 L90,84 Q90,90 84,90 L24,90 Q18,90 18,84 L18,30 Q18,24 24,24Z" />
+
+    <!-- Card top bar — colored accent strip -->
     <path
-        android:fillColor="#333333"
-        android:pathData="M58,50m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
-    <!-- 鱼尾 -->
+        android:fillColor="#FF8A65"
+        android:pathData="M24,24 L84,24 Q90,24 90,30 L90,34 L18,34 L18,30 Q18,24 24,24Z" />
+
+    <!-- ═══ Row 1 — unchecked ═══ -->
     <path
-        android:fillColor="#FFFFFF"
-        android:pathData="M40,54 L30,46 L30,62Z" />
+        android:strokeColor="#D1D1D6"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M30,46m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#E5E5EA"
+        android:pathData="M40,44 L80,44 L80,48 L40,48 Z" />
+
+    <!-- ═══ Row 2 — unchecked ═══ -->
+    <path
+        android:strokeColor="#D1D1D6"
+        android:strokeWidth="2.5"
+        android:fillColor="#00000000"
+        android:pathData="M30,60m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:fillColor="#E5E5EA"
+        android:pathData="M40,58 L74,58 L74,62 L40,62 Z" />
+
+    <!-- ═══ Row 3 — checked ✓ ═══ -->
+    <path
+        android:fillColor="#34C759"
+        android:pathData="M30,74m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <!-- White checkmark -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M27,74 L29.5,77 L34,71" />
+    <path
+        android:fillColor="#D1D1D6"
+        android:pathData="M40,72 L68,72 L68,76 L40,76 Z" />
+
+    <!-- ═══ Row 4 — checked ✓ ═══ -->
+    <path
+        android:fillColor="#34C759"
+        android:pathData="M30,87m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M27,87 L29.5,90 L34,84" />
+    <path
+        android:fillColor="#D1D1D6"
+        android:pathData="M40,85 L60,85 L60,89 L40,89 Z" />
+
 </vector>
