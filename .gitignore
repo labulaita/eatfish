@@ -23,7 +23,19 @@ captures/
 *.jks
 *.keystore
 
-# === OS ===
+# === Google Services ===
+google-services.json
+
+# === Android Profiling ===
+*.hprof
+
+# === Build outputs ===
+output-metadata.json
+
+# === OS Files ===
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# === Logs ===
+*.log
